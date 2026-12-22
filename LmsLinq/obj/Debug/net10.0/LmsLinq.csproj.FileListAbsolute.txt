@@ -1,0 +1,17 @@
+E:\LINQ-Assignment1\my-linq\LmsLinq\bin\Debug\net10.0\LmsLinq.exe
+E:\LINQ-Assignment1\my-linq\LmsLinq\bin\Debug\net10.0\LmsLinq.deps.json
+E:\LINQ-Assignment1\my-linq\LmsLinq\bin\Debug\net10.0\LmsLinq.runtimeconfig.json
+E:\LINQ-Assignment1\my-linq\LmsLinq\bin\Debug\net10.0\LmsLinq.runtimeconfig.dev.json
+E:\LINQ-Assignment1\my-linq\LmsLinq\bin\Debug\net10.0\LmsLinq.dll
+E:\LINQ-Assignment1\my-linq\LmsLinq\bin\Debug\net10.0\LmsLinq.pdb
+E:\LINQ-Assignment1\my-linq\LmsLinq\obj\Debug\net10.0\LmsLinq.GeneratedMSBuildEditorConfig.editorconfig
+E:\LINQ-Assignment1\my-linq\LmsLinq\obj\Debug\net10.0\LmsLinq.AssemblyInfoInputs.cache
+E:\LINQ-Assignment1\my-linq\LmsLinq\obj\Debug\net10.0\LmsLinq.AssemblyInfo.cs
+E:\LINQ-Assignment1\my-linq\LmsLinq\obj\Debug\net10.0\LmsLinq.csproj.CoreCompileInputs.cache
+E:\LINQ-Assignment1\my-linq\LmsLinq\obj\Debug\net10.0\LmsLinq.sourcelink.json
+E:\LINQ-Assignment1\my-linq\LmsLinq\obj\Debug\net10.0\LmsLinq.dll
+E:\LINQ-Assignment1\my-linq\LmsLinq\obj\Debug\net10.0\refint\LmsLinq.dll
+E:\LINQ-Assignment1\my-linq\LmsLinq\obj\Debug\net10.0\LmsLinq.pdb
+E:\LINQ-Assignment1\my-linq\LmsLinq\obj\Debug\net10.0\LmsLinq.genruntimeconfig.cache
+E:\LINQ-Assignment1\my-linq\LmsLinq\obj\Debug\net10.0\ref\LmsLinq.dll
+E:\LINQ-Assignment1\my-linq\LmsLinq\obj\Debug\net10.0\LmsLinq.csproj.Up2Date
